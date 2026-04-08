@@ -1,2 +1,2 @@
 # games-
-snake-water-gun, rock-paper-sissors
+snake-water-gun, rock-paper-scissors
